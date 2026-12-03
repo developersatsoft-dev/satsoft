@@ -46,7 +46,7 @@
 <div class="page">
     <div class="card">
         <h1>Privacy Policy</h1>
-        <p class="updated">Last updated: November 29, 2026</p>
+        <p class="updated">Last updated: December 3, 2026</p>
 
         <p>
             This policy applies to all mobile apps published by <strong>SAT Soft</strong> — on Google Play
@@ -85,7 +85,7 @@
             they touch is processed <strong>on your device</strong> (except system speech recognition, noted below) and is never uploaded to us:
         </p>
         <ul>
-            <li><strong>Camera</strong> — Magnifier Glass (live magnification and on-device text recognition), Video Teleprompter / Promptly (recording video), and BoothPop (taking photo strips; the optional Pose Challenge also uses on-device face detection, see &ldquo;Face data in BoothPop&rdquo; below).</li>
+            <li><strong>Camera</strong> — Magnifier Glass (live magnification and on-device text recognition), Video Teleprompter / Promptly (recording video), Faceprism (face photos, live face analysis and Morning Face Check, all on-device, see &ldquo;Faceprism&rdquo; in section 3), and BoothPop (taking photo strips; the optional Pose Challenge also uses on-device face detection, see &ldquo;Face data in BoothPop&rdquo; below).</li>
             <li><strong>Microphone and speech recognition</strong> — Video Teleprompter / Promptly, to record audio with your video; Smart TV Remote, only for optional voice commands; Lá Vietnamese, only for speaking practice (see section 3).</li>
             <li><strong>Photos and media</strong> — AI Photo Blur (on-device face and background detection), Clean Share (removing EXIF data), SpaceLens (analysing what uses your storage), and saving recordings to your gallery.</li>
             <li><strong>Installed app list</strong> — SpaceLens only, to show which apps use the most storage.</li>
@@ -142,13 +142,15 @@
             <li>Lá Vietnamese also uses the ads (AdMob), consent (UMP), Remote Config and notification services described in sections 2 and 4. Ads are not shown to Pro users.</li>
         </ul>
 
-        <h3 id="facecoach">FaceCoach (Face Rating AI)</h3>
+        <h3 id="facecoach">Faceprism (formerly FaceCoach / Face Rating AI)</h3>
         <ul>
-            <li><strong>Face photos.</strong> FaceCoach analyses the face photos you take or pick entirely on your device using an on-device model. Photos, face landmarks and scores are stored only in the app's private storage on your device and are never uploaded to our servers or to any third party, including our advertising, analytics and crash-reporting providers. They are not used to identify you or to train any model.</li>
-            <li><strong>Deletion.</strong> You can delete all photos, landmarks and scores at any time in Settings &rarr; Delete all data, or by uninstalling the app.</li>
+            <li><strong>Face photos.</strong> Faceprism analyses the face photos you take or pick entirely on your device using an on-device model (Google MediaPipe Face Landmarker). Photos, face landmarks and scores are stored only in the app's private storage on your device and are never uploaded to our servers or to any third party, including our advertising, analytics and crash-reporting providers. They are not used to identify you or to train any model.</li>
+            <li><strong>Live camera face analysis.</strong> Live modes (such as the live face mirror and AR try-on) read the camera preview and run the same on-device model on preview frames to find face landmarks (the position of points such as eyes, nose, jaw and mouth). Frames and landmarks are processed only in memory, are discarded right after each frame, and are never recorded, saved or uploaded unless you choose to take a photo. No faceprint is created and the app does not recognise who you are.</li>
+            <li><strong>Morning Face Check.</strong> This optional feature takes a short selfie, measures it on your device (for example puffiness, under-eye darkness, redness and lighting) and then deletes the photo immediately. Only the resulting numbers and the date are kept, in the app's local storage on your device, to show your trend. They are never uploaded. An optional daily reminder is a local notification scheduled on your device.</li>
+            <li><strong>Deletion.</strong> You can delete all photos, landmarks, scores and Morning Face Check history at any time in Settings &rarr; Delete all data, or by uninstalling the app.</li>
             <li><strong>Purchases.</strong> In-app purchases are processed by Google Play / Apple and managed through <strong>RevenueCat</strong>, which receives the store&rsquo;s purchase receipts and a random anonymous app user ID. It never receives your photos.</li>
             <li><strong>Ads &amp; analytics.</strong> Free users see ads from Google AdMob, which may use your device's advertising ID subject to your consent (EEA/UK consent form). Firebase Analytics and Crashlytics are used to understand usage and fix crashes.</li>
-            <li><strong>Age.</strong> FaceCoach is intended for users aged 18 and over.</li>
+            <li><strong>Age.</strong> Faceprism is intended for users aged 18 and over.</li>
             <li><strong>Scores are estimates.</strong> Beauty scores, potential scores and roasts are AI estimates for entertainment and self-improvement, not objective or medical judgments.</li>
         </ul>
 
