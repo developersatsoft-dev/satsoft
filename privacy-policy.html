@@ -60,7 +60,7 @@
                 Our apps have <strong>no user accounts</strong>. We never ask for your name, email address
                 or phone number. Your photos, videos, recordings, documents, scripts, saved remotes,
                 scores and settings stay on your device — we have no server that stores them. The one
-                exceptions are Brain Rush, the optional style suggestions in BoothPop and the speech
+                exceptions are Nonolo (formerly Brain Rush) on Android, the optional style suggestions in BoothPop and the speech
                 recognition used by some apps, described in section 3.
             </p>
         </div>
@@ -107,12 +107,16 @@
 
         <h2>3. App-specific features</h2>
         <p>
-            Brain Rush and BoothPop are the only apps of ours that send content you create to a server
+            Nonolo (on Android) and BoothPop are the only apps of ours that send content you create to a server
             of ours, and only when you use the features below. Smart TV Remote and Lá Vietnamese use your
             phone's own speech recognition service, as described below.
         </p>
-        <h3>Brain Rush</h3>
+        <h3 id="nonolo">Nonolo (formerly Brain Rush)</h3>
         <ul>
+            <li><strong>Game progress.</strong> Your puzzles, stars, streaks, gems, weekly league and settings are stored only on your device.</li>
+            <li><strong>Pro purchases.</strong> Pro is bought through Google Play Billing or Apple In-App Purchase and managed through <strong>RevenueCat</strong>, which receives the store&rsquo;s purchase records and a random anonymous app user ID. No name, email or advertising ID is sent to RevenueCat.</li>
+            <li><strong>Ads.</strong> Free users see ads from Google AdMob after the consent form (UMP) where required; on iOS the app also asks for App Tracking Transparency permission, and ads still work if you decline. Ads are not shown to Pro users.</li>
+            <li><strong>iOS.</strong> The iOS app does not use Firebase, has no online leaderboard and no online AI tutor; besides AdMob/UMP and RevenueCat it sends nothing to any server.</li>
             <li><strong>Global leaderboard (Android only).</strong> If you publish a score, the display name you type, your score and your country code are stored in Google Cloud Firestore and shown publicly to other players. Your device is identified only by an anonymous Firebase identifier. <strong>Use a nickname, not your real name.</strong> Email us to have an entry removed.</li>
             <li><strong>Online AI tutor.</strong> If you enable it, the prompts you write and recent conversation context are sent to <a href="https://groq.com/privacy-policy/">Groq</a>, which generates the answer. We do not store your prompts. Please do not type personal or sensitive information into a prompt, and note that AI answers can be wrong. The offline tutor sends nothing.</li>
         </ul>
@@ -162,10 +166,10 @@
         </p>
         <p>We do not sell personal information. We use these service providers:</p>
         <ul>
-            <li><strong>Google</strong> — AdMob and the User Messaging Platform (ads and consent), Firebase Analytics, Crashlytics and Remote Config, Google Play Billing, and — for Brain Rush only — Firebase Authentication and Cloud Firestore. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://firebase.google.com/support/privacy">Firebase privacy</a>.</li>
+            <li><strong>Google</strong> — AdMob and the User Messaging Platform (ads and consent), Firebase Analytics, Crashlytics and Remote Config, Google Play Billing, and — for Nonolo (formerly Brain Rush) on Android only — Firebase Authentication and Cloud Firestore. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://firebase.google.com/support/privacy">Firebase privacy</a>.</li>
             <li><strong>Apple</strong> — App Store distribution, In-App Purchase and SKAdNetwork. See <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</li>
             <li><strong>RevenueCat</strong> — validating purchases and keeping premium access in sync, in the apps that offer it (including Lá Vietnamese). See its <a href="https://www.revenuecat.com/privacy/">privacy policy</a>.</li>
-            <li><strong>Groq</strong> — the optional Brain Rush AI tutor only.</li>
+            <li><strong>Groq</strong> — the optional Nonolo AI tutor on Android only.</li>
             <li><strong>Supabase</strong> — stores BoothPop style suggestions and community styles. See its <a href="https://supabase.com/privacy">privacy policy</a>.</li>
         </ul>
         <p>
@@ -207,7 +211,7 @@
         <h2>7. Children</h2>
         <p>
             Our apps are for a general audience and are not directed to children under 13. We do not
-            knowingly collect personal information from children. Parents: if a child uses Brain Rush on
+            knowingly collect personal information from children. Parents: if a child uses Nonolo on
             Android, please make sure they use a nickname on the public leaderboard, and leave the online
             AI tutor turned off if you prefer. Contact us and we will delete anything a child has
             submitted.
