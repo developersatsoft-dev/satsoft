@@ -46,7 +46,7 @@
 <div class="page">
     <div class="card">
         <h1>Privacy Policy</h1>
-        <p class="updated">Last updated: December 20, 2026</p>
+        <p class="updated">Last updated: December 29, 2026</p>
 
         <p>
             This policy applies to all mobile apps published by <strong>SAT Soft</strong> — on Google Play
@@ -72,7 +72,7 @@
         </p>
         <ul>
             <li><strong>Advertising identifiers</strong> — Google Advertising ID on Android; on iOS the IDFA only if you allow tracking. We also use Apple's SKAdNetwork for ad attribution.</li>
-            <li><strong>IP address and coarse location derived from it</strong> (country/region level). No app of ours requests GPS or precise location.</li>
+            <li><strong>IP address and coarse location derived from it</strong> (country/region level). No app of ours requests precise location. Only Skyache can ask for approximate location, to show the air pressure where you are (see section 3).</li>
             <li><strong>Device and app information</strong> — device model, OS version, language, country, app version and an app-instance identifier.</li>
             <li><strong>Usage and diagnostics</strong> — features used, ad impressions and clicks, crash reports and performance data.</li>
             <li><strong>Purchase data</strong> — product ID, purchase and subscription status, transaction token, entitlement status. We never receive your card details.</li>
@@ -82,7 +82,7 @@
         <h2>2. Device permissions</h2>
         <p>
             Permissions depend on the app and are only requested when the feature needs them. Everything
-            they touch is processed <strong>on your device</strong> (except system speech recognition, noted below) and is never uploaded to us:
+            they touch is processed <strong>on your device</strong> (except system speech recognition and the rounded location in Skyache, noted below) and is never uploaded to us:
         </p>
         <ul>
             <li><strong>Camera</strong> — Magnifier Glass (live magnification and on-device text recognition), Video Teleprompter / Promptly (recording video), Faceprism (face photos, live face analysis and Morning Face Check, all on-device, see &ldquo;Faceprism&rdquo; in section 3), and BoothPop (taking photo strips; the optional Pose Challenge also uses on-device face detection, see &ldquo;Face data in BoothPop&rdquo; below).</li>
@@ -90,7 +90,9 @@
             <li><strong>Photos and media</strong> — AI Photo Blur (on-device face and background detection), Clean Share (removing EXIF data), SpaceLens (analysing what uses your storage), and saving recordings to your gallery.</li>
             <li><strong>Installed app list</strong> — SpaceLens only, to show which apps use the most storage.</li>
             <li><strong>Infrared transmitter</strong> — our remote control apps, to send commands to your appliance.</li>
-            <li><strong>Notifications</strong> — optional reminders and media playback controls.</li>
+            <li><strong>Notifications</strong> — optional reminders, media playback controls and, in Skyache, air pressure alerts.</li>
+            <li><strong>Approximate location</strong> — Skyache only, optional; you can type a city instead. Rounded to about 10 km and sent only to the weather services named in section 3.</li>
+            <li><strong>Health Connect (sleep, resting heart rate, steps)</strong> — Skyache only, optional and read-only; processed on your phone and never sent anywhere.</li>
         </ul>
         <p>
             You can revoke any permission at any time in your device settings.
@@ -109,7 +111,7 @@
         <p>
             Nonolo (on Android) and BoothPop are the only apps of ours that send content you create to a server
             of ours, and only when you use the features below. Smart TV Remote and Lá Vietnamese use your
-            phone's own speech recognition service, as described below.
+            phone's own speech recognition service, and Skyache sends a rounded area to weather services, as described below.
         </p>
         <h3 id="nonolo">Nonolo (formerly Brain Rush)</h3>
         <ul>
@@ -158,6 +160,19 @@
             <li><strong>Scores are estimates.</strong> Beauty scores, potential scores and roasts are AI estimates for entertainment and self-improvement, not objective or medical judgments.</li>
         </ul>
 
+        <h3 id="skyache">Skyache (Pressure Headache Log)</h3>
+        <ul>
+            <li><strong>Your diary.</strong> Headache entries, notes, tags, medicine marks and period days are stored only on your phone. We do not receive them, and they are not used for ads or analytics. You can share an export or a &ldquo;My week&rdquo; picture. You can also save a backup of your diary. It is one file with your entries, notes, tags, medicine marks, the air pressure saved with each entry, and period days. It is created on your phone and goes only where you choose to send it. We do not receive it. The file is not encrypted, so anyone who has it can read it. When you restore a backup, the file is read on your phone only. Deleting your diary or uninstalling the app does not delete backup files you saved elsewhere. If you save a picture to your gallery, it includes your headache count. Your photo service may back it up to the cloud. Deleting your diary does not delete saved pictures. Creating a PDF with Chinese, Japanese, Korean, Arabic, Hebrew, Hindi or Thai text or with emoji downloads the font for it from Google Fonts once; Google sees your IP address, but no diary content. Android cloud backup is switched off for the app. You can delete the whole diary in Settings; uninstalling the app also removes it. Without a backup it cannot be brought back.</li>
+            <li><strong>Location.</strong> You can type a city or allow approximate location. The app never asks for precise location. With &ldquo;Use current location&rdquo; it looks again when you open the app (at most once an hour, or after ten minutes if no position could be read), never in the background. The position is rounded to an area of about 10 km before it is saved or sent. That area is sent to MET Norway to get the forecast, and a wider area around it to the NOAA/NWS Aviation Weather Center to get past pressure from airport stations. If you add a trip, the rounded area of the destination is sent in the same way. Weather data for these areas, and when you last used them, is saved on your phone; once an area is neither your place, nor one you used in the last 15 days, nor an upcoming trip, it is deleted at a later background update, at the earliest a day after its last download. A trip that is over is removed the next time you open the app. As with any internet request, these services also see your IP address.</li>
+            <li><strong>Health Connect (optional, Android).</strong> If you turn it on, Skyache reads sleep, resting heart rate and steps to compare them with your own entries. It only reads and never writes. The values are processed on your phone, are not sent to us or to anyone else, and are not used for advertising. You can withdraw access at any time in Health Connect.</li>
+            <li><strong>Phone barometer.</strong> If your phone has one, Skyache reads it when you open the app, once an hour while it stays open, and when you refresh or open Pressure details; never in the background. The readings are saved on the phone to show the current rate of change and are never sent anywhere. Only those of the last three hours are used. Readings older than six hours are deleted when you open the app, when the phone starts, when its time zone changes, when the app is updated, when a new reading is saved, and with each background update of the forecast (about every three hours, only with an internet connection). Until one of these happens they stay on the phone. Uninstalling the app or clearing its storage deletes them as well.</li>
+            <li><strong>Purchases.</strong> Once you have accepted the Welcome screen, Skyache starts RevenueCat each time it opens to check Pro access, even if you use the free version and never buy anything. RevenueCat receives a random app user ID and any available purchase records. Google Play handles payment.</li>
+            <li><strong>Ads, analytics and crash reports.</strong> The free version shows ads from Google AdMob, which may use the advertising ID depending on your consent choice. Firebase Analytics receives app usage events, including the value of purchases and ad revenue, never diary content. Where consent is required, it stores no identifiers on your phone before you answer, nor afterwards if you did not agree to storage; it then gets only signals without identifiers that the app was used. If you agree, it uses an app instance ID and, as far as your agreement covers it, the advertising ID. Where the law requires no consent, it uses both as soon as the app has checked that. Firebase Remote Config delivers app settings. Firebase Crashlytics receives technical crash reports, but only after you have accepted the Welcome screen; from then on it is on whenever the app runs. A crash before that is kept on your phone and may be sent once you have accepted. Remote Config and Crashlytics use a random Firebase installation ID, which is not used for advertising; Remote Config uses it from the first start, also before you have accepted the Welcome screen or answered the consent question.</li>
+            <li><strong>Changing or withdrawing your choice on ads and analytics.</strong> The question is asked on the Welcome screen. Where the law requires it, you can change your answer at any time in Skyache under Settings, &ldquo;Ad privacy choices&rdquo;; the new answer applies at once and your diary is not affected. Data that was sent before is not deleted by this. You can also delete or reset the advertising ID in the Android settings under Ads (often within Google or Privacy); this applies to all apps. Google may ask the question again, for example when its partners change; Skyache then shows it on the Welcome screen at the next start.</li>
+            <li><strong>Not a medical device.</strong> Skyache shows weather information and your own notes.</li>
+            <li>Weather providers: <a href="https://www.met.no/en/About-us/privacy">MET Norway</a> and the <a href="https://aviationweather.gov/">NOAA/NWS Aviation Weather Center</a>. They receive the rounded area and your IP address, nothing from your diary.</li>
+        </ul>
+
         <h2>4. How it is used and who we share it with</h2>
         <p>
             The data above is used to run the app's features, remember your settings, unlock and restore
@@ -170,6 +185,7 @@
             <li><strong>Apple</strong> — App Store distribution, In-App Purchase and SKAdNetwork. See <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</li>
             <li><strong>RevenueCat</strong> — validating purchases and keeping premium access in sync, in the apps that offer it (including Lá Vietnamese). See its <a href="https://www.revenuecat.com/privacy/">privacy policy</a>.</li>
             <li><strong>Groq</strong> — the optional Nonolo AI tutor on Android only.</li>
+            <li><strong>MET Norway and NOAA/NWS Aviation Weather Center</strong> — weather for Skyache; they receive a rounded area and your IP address.</li>
             <li><strong>Supabase</strong> — stores BoothPop style suggestions and community styles. See its <a href="https://supabase.com/privacy">privacy policy</a>.</li>
         </ul>
         <p>
